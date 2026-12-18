@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Translator for Extensiv WMS · Settings</title>
+<link rel="stylesheet" href="popup.css"><main><small>TRANSLATOR FOR EXTENSIV WMS / SETTINGS</small>
+<h1>Warehouse terminology</h1>
+<p>Each language under <code>languages</code> has its own <b style="display:inline;font:inherit;font-weight:bold">terms</b> (English label → translation) and <code>contexts</code>. Put reviewed English labels in <code>extra</code> for native translation in every language. Never add warehouse records. Context rules take priority.</p>
+<p>Use CSS selectors for interface text (include), protected areas (exclude), and safe dropdowns (options). These apply to every language. Saving refreshes translations and clears the cache.</p>
+<textarea id="rules" rows="23" spellcheck="false" aria-label="JSON rules"></textarea>
+<div class="line"><button id="save">Save rules</button><button class="secondary" id="reset">Load defaults into editor</button></div>
+<p id="message" role="status"></p></main><script src="options.js"></script></html>

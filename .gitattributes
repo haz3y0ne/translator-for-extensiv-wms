@@ -1,0 +1,2 @@
+# Store every file byte-for-byte, so line endings never change between platforms.
+* -text

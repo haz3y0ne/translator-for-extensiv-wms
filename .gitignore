@@ -1,0 +1,12 @@
+# Build output
+dist/
+*.zip
+*.crx
+
+# Never commit signing keys
+*.pem
+*.key
+
+# OS clutter
+.DS_Store
+Thumbs.db

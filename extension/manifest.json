@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Translator for Extensiv WMS",
+  "description": "Shows the Extensiv WMS interface in French, translated on your device. Not affiliated with Extensiv.",
+  "version": "2.0.0",
+  "minimum_chrome_version": "138",
+  "icons": {"16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png"},
+  "permissions": ["storage", "offscreen", "webNavigation"],
+  "host_permissions": ["https://*.extensiv.com/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Translator for Extensiv WMS",
+    "default_icon": {"16": "icons/icon16.png", "32": "icons/icon32.png"}
+  },
+  "options_page": "options.html",
+  "content_scripts": [{
+    "matches": ["https://*.extensiv.com/*"],
+    "all_frames": true,
+    "match_origin_as_fallback": true,
+    "run_at": "document_idle",
+    "js": ["translator.js"]
+  }]
+}

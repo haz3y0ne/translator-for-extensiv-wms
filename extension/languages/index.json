@@ -1,0 +1,11 @@
+{
+  "fr": {
+    "name": "Français",
+    "englishName": "French",
+    "dictionary": "languages/fr.json",
+    "compact": {
+      "Update": {"short": "MàJ", "full": ["Mettre à jour", "Mise à jour"], "pairedWith": "Apply"},
+      "Apply": {"short": "OK", "full": ["Appliquer"], "pairedWith": "Update"}
+    }
+  }
+}

@@ -1,0 +1,22 @@
+:root{font:14px/1.45 "Segoe UI",system-ui,sans-serif;color:#183450;background:#f4f7fa;accent-color:#067365}
+*{box-sizing:border-box}body{margin:0}.popup{width:354px;padding:18px}
+header,footer,.line,label,.switch,.stats{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:18px;letter-spacing:-.45px;margin:0 auto 0 0}
+.mark{display:grid;place-items:center;font:bold 15px Georgia;color:white;background:#087768;width:31px;height:31px;border-radius:9px}
+button{font:600 14px "Segoe UI",sans-serif;padding:11px 13px;background:#076f62;color:white;border:0;border-radius:8px;cursor:pointer}
+button:hover{filter:brightness(.9)}button:disabled{opacity:.55;cursor:default}
+.link{padding:4px 0;font-size:13px;background:transparent;color:#08685f;white-space:nowrap}
+.link:hover{text-decoration:underline}
+.switch{background:#e2e9f0;padding:4px;margin:19px 0 12px;border-radius:11px}
+.switch button{flex:1;background:none;color:#476078;padding:9px}
+.switch [aria-pressed=true]{background:white;color:#08685f;box-shadow:0 1px 4px #233f5b27}
+section,main{background:white;border:1px solid #dce4eb;border-radius:12px;padding:13px}
+strong{font-size:13px}.stats{border-top:1px solid #e6ebef;margin-top:11px;padding-top:11px;text-align:center;font-size:12px;color:#50657a}
+.stats div{flex:1}b{display:block;font-size:21px;color:#193552;font-variant-numeric:tabular-nums}
+progress{width:100%}p{color:#526779;font-size:13px}label{font-size:13px;font-weight:500}
+input{width:17px;height:17px;margin:0;cursor:pointer}
+.popup>button{width:100%;margin-top:10px}.secondary{background:#e4ebf1;color:#294866}
+footer{margin-top:16px;padding:10px 0 0;border-top:1px solid #dce4eb}
+#details{margin-top:12px}ol{padding:0;list-style:none;font-size:12px;overflow-wrap:anywhere}li{padding:6px;border-bottom:1px solid #dce4eb}
+main{max-width:620px;margin:8vh auto;padding:32px}main h1{font-size:26px;margin-top:6px}main p{font-size:15px}small{font-weight:700;letter-spacing:1px;color:#087768}
+textarea{width:100%;display:block;margin:16px 0;padding:12px;border:1px solid #a3b5c6;border-radius:8px;font:13px/1.5 Consolas,monospace;resize:vertical}

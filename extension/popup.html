@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Translator for Extensiv WMS</title>
+<link rel="stylesheet" href="popup.css"><body class="popup">
+<header><span class="mark">Aa</span><h1>Translator for Extensiv WMS</h1><button class="link" id="settings">Settings</button></header>
+<div class="switch" id="languages"><button id="en" data-language="en">English</button></div>
+<section><div class="line"><strong id="state" role="status">Checking the browser…</strong><button class="link" id="setup">Model setup</button></div>
+<progress max="100" hidden></progress>
+<div class="stats"><div><b id="frames">–</b>Active frames</div><div><b id="total">–</b>Translated</div><div><b id="cache">–</b>Cached</div></div></section>
+<p id="hint"></p>
+<label>Translate automatically<input type="checkbox" id="automatic"></label>
+<button id="current">Translate current page</button>
+<button id="restore" class="secondary">Restore original language</button>
+<footer><button class="link" id="clear">Clear cache</button><label>Debug mode<input type="checkbox" id="debug"></label></footer>
+<div id="details" hidden><div class="line"><strong>Frame inspection</strong><button id="refresh" class="link">Refresh</button></div><ol></ol></div>
+<script src="popup.js"></script></body></html>

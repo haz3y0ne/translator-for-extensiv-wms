@@ -1,0 +1,31 @@
+{
+  "options": "[data-ui-options], select[name=pageSize], select[name=sortOrder], .k-pager-sizes",
+  "include": "nav, button, label, legend, h1,h2,h3,h4,h5,h6, th, thead, [role=\"navigation\"], [role=\"tab\"], [role=\"button\"], [role=\"heading\"], [role=\"columnheader\"], [role=\"menuitem\"], [role=\"menu\"], [role=\"toolbar\"], [role=\"dialog\"], dialog, [role=\"alert\"], [role=\"status\"], [role=\"tooltip\"], .k-button, .k-menu, .k-grid-header, .k-pager-wrap, .k-pager, .k-toolbar, .k-tooltip, .k-window-title, .k-notification, .field-validation-error, .validation-summary-errors, .modal-title, .modal-footer, .dropdown-menu, .toast, [data-ui]",
+  "exclude": ".customer-name, .company-name, .product, .description, .address, .barcode, .sku, .order-number, .tracking-number, .location-code, .k-grid-content, .k-list-item, .k-item[role=\"option\"], [data-field-value], [data-customer], [data-sku], [data-product]",
+  "extra": [],
+  "languages": {
+    "fr": {
+      "terms": {},
+      "contexts": [
+        {
+          "selector": "#verticalMenu #wms_Purchase_Orders",
+          "terms": {
+            "Purchase Orders": "Achats"
+          }
+        },
+        {
+          "selector": "#sortable-section li button",
+          "terms": {
+            "Update": "Mise à jour"
+          }
+        },
+        {
+          "selector": "[data-ui=\"order-status\"]",
+          "terms": {
+            "Open": "Ouverte"
+          }
+        }
+      ]
+    }
+  }
+}
