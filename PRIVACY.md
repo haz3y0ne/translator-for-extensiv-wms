@@ -29,4 +29,4 @@ These items are kept in your browser's local extension storage, never sent anywh
 
 ## Contact
 
-Questions about this policy: open an issue on the project's GitHub repository.
+Questions about this policy: open an issue at https://github.com/haz3y0ne/translator-for-extensiv-wms/issues.

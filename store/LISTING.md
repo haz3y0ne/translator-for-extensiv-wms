@@ -10,8 +10,8 @@ Text and answers to paste into the Chrome Web Store Developer Dashboard and Micr
 | Short description (max 132 characters) | Shows the Extensiv WMS interface in French, translated on your device. Not affiliated with Extensiv. |
 | Category | Chrome: Workflow & Planning (Productivity). Edge: Productivity |
 | Language | English |
-| Privacy policy URL | Link to `PRIVACY.md` in the public GitHub repository |
-| Homepage / support URL | The public GitHub repository |
+| Privacy policy URL | https://github.com/haz3y0ne/translator-for-extensiv-wms/blob/main/PRIVACY.md |
+| Homepage / support URL | https://github.com/haz3y0ne/translator-for-extensiv-wms |
 | Pricing | Free |
 | Visibility | Public |
 
@@ -81,5 +81,5 @@ Then certify:
 ## Notes for reviewers (optional field)
 
 ```text
-The extension only runs on https://*.extensiv.com/, which requires an Extensiv WMS account. It translates interface labels using the browser's built-in Translator API (Chrome 138+). No data leaves the device. Source code: <public GitHub URL>.
+The extension only runs on https://*.extensiv.com/, which requires an Extensiv WMS account. It translates interface labels using the browser's built-in Translator API (Chrome 138+). No data leaves the device. Source code: https://github.com/haz3y0ne/translator-for-extensiv-wms
 ```
